@@ -3,6 +3,14 @@ using namespace std;
 
 int main()
 {
-    cout << "meenakshi manjhi";
+    int a, b, sum;
+
+    cout << "Enter two numbers: ";
+    cin >> a >> b;
+
+    sum = a + b;
+
+    cout << "Sum = " << sum;
+
     return 0;
 }
